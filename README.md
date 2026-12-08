@@ -6,13 +6,12 @@ Workstation SPS, Teknik Instrumentasi, Fakultas Vokasi ITS. Dosen pengampu Ahmad
 
 Jalankan dari folder ini dengan PowerShell. Di mesin pengembangan, launcher dapat menggunakan lingkungan Python yang sudah disiapkan. Pada mesin lain, buat lingkungan Python 3.11+ terlebih dahulu.
 
-Catatan: Apabila file yang tersedia pada repository belum mencakup seluruh kebutuhan aplikasi atau kurang optimal untuk menjalankan sistem, pengguna dapat mengakses paket aplikasi yang lebih lengkap melalui bagian Releases pada repository ini. Bagian tersebut menyediakan keseluruhan file dashboard beserta file pendukung dan hasil pengujian yang diperlukan.
-
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\run_gui.ps1 -DatasetPath "D:\SPS TUBES\Datasets.zip"
 ```
+Catatan: Apabila file yang tersedia pada repository belum mencakup seluruh kebutuhan aplikasi atau kurang optimal untuk menjalankan sistem, pengguna dapat mengakses paket aplikasi yang lebih lengkap melalui bagian Releases pada repository ini. Bagian tersebut menyediakan keseluruhan file dashboard beserta file pendukung dan hasil pengujian yang diperlukan.
 
 Launcher menerima folder Datasets yang telah diekstrak. Gunakan `-Build` untuk membangun ulang dengan Cargo. Gunakan `-PythonExe` untuk memilih interpreter.
 
